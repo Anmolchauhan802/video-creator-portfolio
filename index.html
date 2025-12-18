@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Anmol Chauhan</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", Arial, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            color: #f1f1f1;
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        header {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: radial-gradient(circle at top, #1b2735, #090a0f);
+        }
+
+        header h1 {
+            font-size: 3.2rem;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            margin: 15px 0;
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 28px;
+            background: #00c6ff;
+            color: #000;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 30px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #00f2fe;
+            transform: translateY(-2px);
+        }
+
+        section {
+            padding: 80px 0;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 2.4rem;
+            margin-bottom: 40px;
+        }
+
+        #about p {
+            max-width: 800px;
+            margin: auto;
+            font-size: 1.05rem;
+            text-align: center;
+            opacity: 0.95;
+        }
+
+        .portfolio-items {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .portfolio-item {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 20px;
+            border-radius: 16px;
+            backdrop-filter: blur(10px);
+            transition: 0.3s;
+        }
+
+        .portfolio-item:hover {
+            transform: translateY(-6px);
+        }
+
+        .portfolio-item h3 {
+            text-align: center;
+            margin-bottom: 15px;
+            font-weight: 500;
+        }
+
+        iframe {
+            width: 100%;
+            height: 220px;
+            border-radius: 12px;
+        }
+
+        #contact p {
+            text-align: center;
+            margin: 10px 0;
+        }
+
+        #contact a {
+            color: #00c6ff;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        footer {
+            padding: 20px 0;
+            text-align: center;
+            background: #05070a;
+            font-size: 0.9rem;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Hero Section -->
+    <header>
+        <div class="container">
+            <h1>ANMOL CHAUHAN</h1>
+            <p>C++ Programming Video Creator & Technical Content Editor</p>
+            <a href="#portfolio" class="btn">View Portfolio</a>
+        </div>
+    </header>
+
+    <!-- About -->
+    <section id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>
+                I am Anmol Chauhan, a technical content creator specializing in
+                C++ programming videos and structured educational content.
+                I focus on clarity, logical flow, and visual explanation to make
+                complex programming concepts easy to understand.
+                I have been creating and editing programming-focused content since 2020
+                and manage a growing YouTube channel with 3K+ subscribers.
+            </p>
+        </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section id="portfolio">
+        <div class="container">
+            <h2>Featured Work</h2>
+
+            <div class="portfolio-items">
+
+                <div class="portfolio-item">
+                    <h3>C++ Concept Explanation Video</h3>
+                    <iframe
+                        src="https://www.youtube.com/embed/GCtMQw6ot2k"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+
+                <div class="portfolio-item">
+                    <h3>Problem Solving & Logic Building</h3>
+                    <iframe
+                        src="https://www.youtube.com/embed/GCtMQw6ot2k"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <div class="container">
+            <h2>Contact</h2>
+            <p>Email: <a href="mailto:anmol.333333.0@gmail.com">anmol.333333.0@gmail.com</a></p>
+            <p>LinkedIn: <a href="https://www.linkedin.com/in/anmol-chauhan-70219a266/" target="_blank">View Profile</a></p>
+            <p>YouTube: <a href="https://youtube.com/@binarycodingg" target="_blank">BinaryCodingg</a></p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2024 Anmol Chauhan. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
